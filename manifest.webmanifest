@@ -2,7 +2,7 @@
  "id": "/",
  "name": "Nivesh Sahayak TDS",
  "short_name": "NS TDS",
- "description": "Free TDS calculator under section 393",
+ "description": "Free TDS check, return and Form 130 / 131 drafts from Excel or Tally",
  "start_url": "/",
  "scope": "/",
  "display": "standalone",
