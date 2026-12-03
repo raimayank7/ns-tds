@@ -179,7 +179,7 @@
       if (r.rate != null && r.deducted > 0 && r.dueRate && Math.abs(r.rate - r.dueRate) > 0.001 && !r.ldc) r.warns.push('rate');
       r.dedOn = r.ded || r.date;
       if (r.ded && r.ded > r.date && r.deducted > 0) r.warns.push('lateded');
-      r.depDue = r.deducted > 0 ? T.depositDue(r.dedOn) : '';
+      r.depDue = r.deducted > 0 ? T.depositDue(r.dedOn, r.sec) : '';
       r.intDed = r.ded && r.ded > r.date && r.deducted > 0 ? T.interest(Math.min(r.deducted, r.due || r.deducted), r.date, r.ded, 1) : 0;
       r.intShort = r.diff < -1 && !r.ldc ? T.interest(-r.diff, r.date, now, 1) : 0;
       if (r.deducted > 0) {
@@ -200,7 +200,7 @@
     var by = {};
     res.good.forEach(function (r) {
       if (!(r.deducted > 0 || r.due > 0)) return;
-      var ym = (r.deducted > 0 ? r.dedOn : r.date).slice(0, 7), k = ym + '|' + r.sec, b = by[k] || (by[k] = { ym: ym, sec: r.sec, n: 0, due: 0, deducted: 0, paid: 0, unpaid: 0, late: 0, interest: 0, depDue: T.depositDue(ym + '-01'), ch: {} });
+      var ym = (r.deducted > 0 ? r.dedOn : r.date).slice(0, 7), k = ym + '|' + r.sec, b = by[k] || (by[k] = { ym: ym, sec: r.sec, n: 0, due: 0, deducted: 0, paid: 0, unpaid: 0, late: 0, interest: 0, depDue: T.depositDue(ym + '-01', r.sec), ch: {} });
       b.n++; b.due = r2(b.due + r.due); b.deducted = r2(b.deducted + r.deducted); b.interest = r2(b.interest + r.interest);
       if (r.chdate) { b.paid = r2(b.paid + r.deducted); var ck = (r.bsr || '') + '/' + (r.chsr || '') + '/' + r.chdate; b.ch[ck] = { bsr: r.bsr, serial: r.chsr, date: r.chdate }; if (r.late) b.late++; }
       else if (r.deducted > 0) b.unpaid = r2(b.unpaid + r.deducted);

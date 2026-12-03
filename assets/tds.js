@@ -33,7 +33,7 @@
     else if (s[4] === 'over') { base = Math.max(0, ytd + amt - s[5]) - Math.max(0, ytd - s[5]); apply = base > 0; why = apply ? '' : t('td.no.q', { l: money(s[5]) }); }
     if (!pan) rate = LOW5[s[0]] ? 5 : Math.max(20, rate);
     var tds = apply ? Math.round(base * rate / 100) : 0, gst = num($('#td-gst').value), pay = r2(amt + gst - tds);
-    var d = new Date(date), dep = d.getMonth() === 2 ? new Date(d.getFullYear(), 3, 30) : new Date(d.getFullYear(), d.getMonth() + 1, 7);
+    var d = new Date(date), dep = (s[0] === 'ib' || s[0] === 'm') ? new Date(d.getFullYear(), d.getMonth() + 1, 30) : d.getMonth() === 2 ? new Date(d.getFullYear(), 3, 30) : new Date(d.getFullYear(), d.getMonth() + 1, 7);   /* audit 3 Dec: Form No. 141 payments: 30 days from the month end */
     var old = date < '2026-04-01';
     var label = old ? t('td.sec.old', { o: s[1] }) : t('td.sec.new', { o: s[1] }).replace('393', s[6]);
     $('#td-out').innerHTML = '<div class="g1-tiles"><div class="hi"><span>' + esc(t('td.k.tds')) + '</span><b>' + m(tds) + '</b></div><div><span>' + esc(t('td.k.rate')) + '</span><b>' + (apply ? rate + '%' : '—') + '</b></div>' +
@@ -64,10 +64,10 @@
     out.forEach(function (x) { var k = x.d.date.slice(0, 7) + '|' + (x.d.tdsSec || '—'); var b = bym[k] || (bym[k] = { mon: x.d.date.slice(0, 7), sec: x.d.tdsSec || '—', n: 0, base: 0, tds: 0 }); b.n++; b.base = r2(b.base + x.base); b.tds = r2(b.tds + x.tds); });
     var rows = Object.keys(bym).sort().map(function (k) { return bym[k]; });
     var mon = function (s) { var d = new Date(s + '-01'); return d.toLocaleString('en-IN', { month: 'short', year: 'numeric' }); };
-    var depOf = function (s) { var y2 = +s.slice(0, 4), mo = +s.slice(5, 7); return mo === 3 ? '30 Apr ' + y2 : '7 ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][mo % 12] + ' ' + (mo === 12 ? y2 + 1 : y2); };
+    var depOf = function (s, sec) { var y2 = +s.slice(0, 4), mo = +s.slice(5, 7); if (/194-?IB|194M|2\(i\)|6\(ii\)/i.test(sec || '')) { var e = new Date(y2, mo, 30); return e.getDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][e.getMonth()] + ' ' + e.getFullYear(); } return mo === 3 ? '30 Apr ' + y2 : '7 ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][mo % 12] + ' ' + (mo === 12 ? y2 + 1 : y2); };
     var tbl = function (head, body) { return body.length ? '<div class="g1-tw"><table class="g1-t"><thead><tr>' + head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>' + body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td' + (typeof c === 'number' ? ' class="n"' : '') + '>' + esc(typeof c === 'number' ? m(c) : c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '<p class="soft">' + esc(t('g1.none')) + '</p>'; };
     $('#td-reg').innerHTML = '<h3>' + esc(t('td.h.reg')) + '</h3><p class="soft">' + esc(t('td.h.regh')) + '</p>' +
-      tbl([t('td.c.mon'), t('td.c.sec'), t('td.c.n'), t('td.c.base'), t('td.k.tds'), t('td.k.dep')], rows.map(function (r) { return [mon(r.mon), r.sec, String(r.n), r.base, r.tds, depOf(r.mon)]; })) +
+      tbl([t('td.c.mon'), t('td.c.sec'), t('td.c.n'), t('td.c.base'), t('td.k.tds'), t('td.k.dep')], rows.map(function (r) { return [mon(r.mon), r.sec, String(r.n), r.base, r.tds, depOf(r.mon, r.sec)]; })) +
       '<h3>' + esc(t('td.h.cut')) + '</h3><p class="soft">' + esc(t('td.h.cuth')) + '</p>' +
       tbl([t('g1.c.date'), t('td.c.no'), t('td.c.from'), t('td.c.recd'), t('td.k.tds')], cut.map(function (d) { return [NS.fmtDate(d.date), d.no || '', d.buyer && d.buyer.name || '', num(d.amount), num(d.tds)]; }));
   }
