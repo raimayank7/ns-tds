@@ -1,0 +1,61 @@
+Sample Sharma Traders Pvt Ltd
+Sample Ravi Builders
+Ledger Account
+01-Apr-2026 to 31-Dec-2026
+
+Date,Particulars,Vch Type,Vch No.,Debit,Credit
+,Opening Balance,,,,"20,000.00"
+5-Apr-26,By Contract Charges,Purchase,RB/104,,"49,560.00"
+,"Bill for civil work, month 4",,,,
+5-Apr-26,To TDS on Contract 194C,Journal,J/4,840.00,
+,TDS @ 2% on bill RB/104,,,,
+20-Apr-26,To HDFC Bank,Payment,P/4,"68,720.00",
+,NEFT,,,,
+5-May-26,By Contract Charges,Purchase,RB/105,,"44,840.00"
+,"Bill for civil work, month 5",,,,
+5-May-26,To TDS on Contract 194C,Journal,J/5,760.00,
+,TDS @ 2% on bill RB/105,,,,
+20-May-26,To HDFC Bank,Payment,P/5,"44,080.00",
+,NEFT,,,,
+5-Jun-26,By Contract Charges,Purchase,RB/106,,"53,100.00"
+,"Bill for civil work, month 6",,,,
+5-Jun-26,To TDS on Contract 194C,Journal,J/6,900.00,
+,TDS @ 2% on bill RB/106,,,,
+20-Jun-26,To HDFC Bank,Payment,P/6,"52,200.00",
+,NEFT,,,,
+5-Jul-26,By Contract Charges,Purchase,RB/107,,"61,360.00"
+,"Bill for civil work, month 7",,,,
+20-Jul-26,To HDFC Bank,Payment,P/7,"61,360.00",
+,NEFT,,,,
+5-Aug-26,By Contract Charges,Purchase,RB/108,,"47,200.00"
+,"Bill for civil work, month 8",,,,
+5-Aug-26,To TDS on Contract 194C,Journal,J/8,800.00,
+,TDS @ 2% on bill RB/108,,,,
+20-Aug-26,To HDFC Bank,Payment,P/8,"46,400.00",
+,NEFT,,,,
+5-Sep-26,By Contract Charges,Purchase,RB/109,,"55,460.00"
+,"Bill for civil work, month 9",,,,
+20-Sep-26,To HDFC Bank,Payment,P/9,"54,520.00",
+,NEFT,,,,
+2-Oct-26,To TDS on Contract 194C,Journal,J/9,940.00,
+,TDS @ 2% on bill RB/109,,,,
+5-Oct-26,By Contract Charges,Purchase,RB/110,,"42,480.00"
+,"Bill for civil work, month 10",,,,
+20-Oct-26,To HDFC Bank,Payment,P/10,"42,480.00",
+,NEFT,,,,
+5-Nov-26,By Contract Charges,Purchase,RB/111,,"59,000.00"
+,"Bill for civil work, month 11",,,,
+5-Nov-26,To TDS on Contract 194C,Journal,J/11,"1,000.00",
+,TDS @ 2% on bill RB/111,,,,
+20-Nov-26,To HDFC Bank,Payment,P/11,"58,000.00",
+,NEFT,,,,
+5-Dec-26,By Contract Charges,Purchase,RB/112,,"51,920.00"
+,"Bill for civil work, month 12",,,,
+5-Dec-26,To TDS on Contract 194C,Journal,J/12,880.00,
+,TDS @ 2% on bill RB/112,,,,
+20-Dec-26,To HDFC Bank,Payment,P/12,"51,040.00",
+,NEFT,,,,
+28-Dec-26,To HDFC Bank,Payment,P/99,"30,000.00",
+,Advance for January work,,,,
+,Current Total,,,"5,14,920.00","4,84,920.00"
+,Closing Balance,,,,"30,000.00"

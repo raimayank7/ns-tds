@@ -1,0 +1,20 @@
+Sample Kapoor Consultants
+Sample Sharma Traders Pvt Ltd
+Ledger Account
+01-Apr-2026 to 30-Nov-2026
+
+Date,Account,Type,Vch/Bill No,Debit (Rs.),Credit (Rs.),Balance (Rs.)
+10-04-2026,Professional Fees (Sales),Sale,KC/001,"29,500.00",,"29,500.00 Dr"
+20-04-2026,ICICI Bank,Rcpt,R0,,"29,500.00",0.00 Dr
+12-05-2026,Professional Fees (Sales),Sale,KC/002,"35,400.00",,"35,400.00 Dr"
+22-05-2026,ICICI Bank,Rcpt,R1,,"35,400.00",0.00 Dr
+15-06-2026,Professional Fees (Sales),Sale,KC/003,"23,600.00",,"23,600.00 Dr"
+25-06-2026,TDS Receivable,Jrnl,JV2,,"2,000.00","21,600.00 Dr"
+25-06-2026,ICICI Bank,Rcpt,R2,,"21,600.00",0.00 Dr
+01-08-2026,Professional Fees (Sales),Sale,KC/004,"70,800.00",,"70,800.00 Dr"
+11-08-2026,TDS Receivable,Jrnl,JV3,,"6,000.00","64,800.00 Dr"
+11-08-2026,ICICI Bank,Rcpt,R3,,"64,800.00",0.00 Dr
+03-11-2026,Professional Fees (Sales),Sale,KC/005,"17,700.00",,"17,700.00 Dr"
+13-11-2026,TDS Receivable,Jrnl,JV4,,"1,500.00","16,200.00 Dr"
+13-11-2026,ICICI Bank,Rcpt,R4,,"16,200.00",0.00 Dr
+,Total,,,"1,77,000.00","1,77,000.00",0.00 Dr

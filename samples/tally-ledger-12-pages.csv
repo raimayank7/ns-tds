@@ -1,0 +1,755 @@
+Sample Sharma Traders Pvt Ltd
+Sample Fast Roadlines
+Ledger Account
+01-Apr-2026 to 31-Mar-2027
+
+Date,Particulars,Vch Type,Vch No.,Debit,Credit
+,Opening Balance,,,,"15,000.00"
+1-Apr-26,By Freight Inward,Purchase,TR/0401,,"6,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Apr-26,By Freight Inward,Purchase,TR/0402,,"24,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Apr-26,By Freight Inward,Purchase,TR/0403,,"4,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Apr-26,To SBI Current A/c,Payment,BP/0403,"31,770.00",
+,Weekly payment,,,,
+6-Apr-26,By Freight Inward,Purchase,TR/0406,,"5,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+7-Apr-26,By Freight Inward,Purchase,TR/0407,,"5,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Apr-26,By Freight Inward,Purchase,TR/0408,,"17,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Apr-26,By Loading and Unloading,Purchase,LU/0408,,"4,850.00"
+,Labour at godown,,,,
+9-Apr-26,By Freight Inward,Purchase,TR/0409,,"17,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Apr-26,By Freight Inward,Purchase,TR/0410,,"13,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Apr-26,By Loading and Unloading,Purchase,LU/0410,,"4,800.00"
+,Labour at godown,,,,
+10-Apr-26,To SBI Current A/c,Payment,BP/0410,"64,962.00",
+,Weekly payment,,,,
+13-Apr-26,By Freight Inward,Purchase,TR/0413,,"24,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Apr-26,By Loading and Unloading,Purchase,LU/0413,,"7,350.00"
+,Labour at godown,,,,
+14-Apr-26,By Freight Inward,Purchase,TR/0414,,"6,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Apr-26,By Freight Inward,Purchase,TR/0415,,"20,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Apr-26,By Loading and Unloading,Purchase,LU/0415,,"4,400.00"
+,Labour at godown,,,,
+16-Apr-26,By Freight Inward,Purchase,TR/0416,,"17,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Apr-26,By Freight Inward,Purchase,TR/0417,,"18,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Apr-26,By Loading and Unloading,Purchase,LU/0417,,"8,800.00"
+,Labour at godown,,,,
+17-Apr-26,To SBI Current A/c,Payment,BP/0417,"1,03,471.00",
+,Weekly payment,,,,
+20-Apr-26,By Freight Inward,Purchase,TR/0420,,"11,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-Apr-26,By Freight Inward,Purchase,TR/0422,,"9,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Apr-26,By Freight Inward,Purchase,TR/0423,,"9,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Apr-26,By Loading and Unloading,Purchase,LU/0423,,"5,800.00"
+,Labour at godown,,,,
+24-Apr-26,By Freight Inward,Purchase,TR/0424,,"25,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Apr-26,By Loading and Unloading,Purchase,LU/0424,,"7,700.00"
+,Labour at godown,,,,
+24-Apr-26,To SBI Current A/c,Payment,BP/0424,"71,952.00",
+,Weekly payment,,,,
+27-Apr-26,By Freight Inward,Purchase,TR/0427,,"4,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+27-Apr-26,By Loading and Unloading,Purchase,LU/0427,,"7,350.00"
+,Labour at godown,,,,
+28-Apr-26,By Freight Inward,Purchase,TR/0428,,"11,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Apr-26,By Loading and Unloading,Purchase,LU/0428,,"8,250.00"
+,Labour at godown,,,,
+28-Apr-26,To TDS on Freight 194C,Journal,JV/04,"6,247.00",
+,TDS for the month,,,,
+29-Apr-26,By Freight Inward,Purchase,TR/0429,,"20,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+29-Apr-26,By Loading and Unloading,Purchase,LU/0429,,"6,000.00"
+,Labour at godown,,,,
+30-Apr-26,By Freight Inward,Purchase,TR/0430,,"11,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-May-26,By Freight Inward,Purchase,TR/0501,,"14,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-May-26,By Loading and Unloading,Purchase,LU/0501,,"3,150.00"
+,Labour at godown,,,,
+1-May-26,To SBI Current A/c,Payment,BP/0501,"80,818.00",
+,Weekly payment,,,,
+5-May-26,By Freight Inward,Purchase,TR/0505,,"20,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-May-26,By Loading and Unloading,Purchase,LU/0505,,"5,950.00"
+,Labour at godown,,,,
+6-May-26,By Freight Inward,Purchase,TR/0506,,"20,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+7-May-26,By Freight Inward,Purchase,TR/0507,,"12,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-May-26,By Freight Inward,Purchase,TR/0508,,"14,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-May-26,To SBI Current A/c,Payment,BP/0508,"74,682.00",
+,Weekly payment,,,,
+11-May-26,By Freight Inward,Purchase,TR/0511,,"15,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-May-26,By Loading and Unloading,Purchase,LU/0511,,"5,650.00"
+,Labour at godown,,,,
+12-May-26,By Freight Inward,Purchase,TR/0512,,"9,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-May-26,By Freight Inward,Purchase,TR/0514,,"7,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-May-26,By Freight Inward,Purchase,TR/0515,,"25,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-May-26,By Loading and Unloading,Purchase,LU/0515,,"7,500.00"
+,Labour at godown,,,,
+15-May-26,To SBI Current A/c,Payment,BP/0515,"71,278.00",
+,Weekly payment,,,,
+19-May-26,By Freight Inward,Purchase,TR/0519,,"13,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+20-May-26,By Freight Inward,Purchase,TR/0520,,"12,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-May-26,By Freight Inward,Purchase,TR/0521,,"7,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-May-26,By Loading and Unloading,Purchase,LU/0521,,"4,950.00"
+,Labour at godown,,,,
+22-May-26,By Freight Inward,Purchase,TR/0522,,"24,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-May-26,To SBI Current A/c,Payment,BP/0522,"63,828.00",
+,Weekly payment,,,,
+25-May-26,By Freight Inward,Purchase,TR/0525,,"3,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-May-26,By Loading and Unloading,Purchase,LU/0525,,"8,800.00"
+,Labour at godown,,,,
+26-May-26,By Freight Inward,Purchase,TR/0526,,"17,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-May-26,By Loading and Unloading,Purchase,LU/0526,,"3,600.00"
+,Labour at godown,,,,
+27-May-26,By Freight Inward,Purchase,TR/0527,,"16,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-May-26,By Freight Inward,Purchase,TR/0528,,"21,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-May-26,By Loading and Unloading,Purchase,LU/0528,,"7,000.00"
+,Labour at godown,,,,
+28-May-26,To TDS on Freight 194C,Journal,JV/05,"6,074.00",
+,TDS for the month,,,,
+29-May-26,By Freight Inward,Purchase,TR/0529,,"13,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+29-May-26,By Loading and Unloading,Purchase,LU/0529,,"7,100.00"
+,Labour at godown,,,,
+29-May-26,To SBI Current A/c,Payment,BP/0529,"89,251.00",
+,Weekly payment,,,,
+1-Jun-26,By Freight Inward,Purchase,TR/0601,,"4,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Jun-26,By Freight Inward,Purchase,TR/0602,,"5,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Jun-26,By Loading and Unloading,Purchase,LU/0602,,"2,650.00"
+,Labour at godown,,,,
+3-Jun-26,By Freight Inward,Purchase,TR/0603,,"17,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Jun-26,By Loading and Unloading,Purchase,LU/0603,,"3,250.00"
+,Labour at godown,,,,
+5-Jun-26,By Freight Inward,Purchase,TR/0605,,"4,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-Jun-26,To SBI Current A/c,Payment,BP/0605,"43,755.00",
+,Weekly payment,,,,
+8-Jun-26,By Freight Inward,Purchase,TR/0608,,"6,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Jun-26,By Freight Inward,Purchase,TR/0610,,"15,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Jun-26,By Loading and Unloading,Purchase,LU/0610,,"8,200.00"
+,Labour at godown,,,,
+12-Jun-26,By Freight Inward,Purchase,TR/0612,,"15,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Jun-26,By Loading and Unloading,Purchase,LU/0612,,"3,800.00"
+,Labour at godown,,,,
+12-Jun-26,To SBI Current A/c,Payment,BP/0612,"48,701.00",
+,Weekly payment,,,,
+15-Jun-26,By Freight Inward,Purchase,TR/0615,,"11,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Jun-26,By Freight Inward,Purchase,TR/0616,,"20,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Jun-26,By Loading and Unloading,Purchase,LU/0616,,"2,250.00"
+,Labour at godown,,,,
+17-Jun-26,By Freight Inward,Purchase,TR/0617,,"16,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Jun-26,By Freight Inward,Purchase,TR/0618,,"3,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Jun-26,By Freight Inward,Purchase,TR/0619,,"19,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Jun-26,To SBI Current A/c,Payment,BP/0619,"71,740.00",
+,Weekly payment,,,,
+22-Jun-26,By Freight Inward,Purchase,TR/0622,,"9,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Jun-26,By Freight Inward,Purchase,TR/0624,,"8,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Jun-26,By Freight Inward,Purchase,TR/0625,,"11,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Jun-26,By Freight Inward,Purchase,TR/0626,,"23,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Jun-26,To SBI Current A/c,Payment,BP/0626,"54,784.00",
+,Weekly payment,,,,
+28-Jun-26,To TDS on Freight 194C,Journal,JV/06,"4,303.00",
+,TDS for the month,,,,
+30-Jun-26,By Freight Inward,Purchase,TR/0630,,"23,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Jul-26,By Freight Inward,Purchase,TR/0701,,"8,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Jul-26,By Freight Inward,Purchase,TR/0702,,"3,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Jul-26,By Freight Inward,Purchase,TR/0703,,"15,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Jul-26,By Loading and Unloading,Purchase,LU/0703,,"6,400.00"
+,Labour at godown,,,,
+3-Jul-26,To SBI Current A/c,Payment,BP/0703,"53,041.00",
+,Weekly payment,,,,
+6-Jul-26,By Freight Inward,Purchase,TR/0706,,"21,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Jul-26,By Freight Inward,Purchase,TR/0708,,"8,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Jul-26,By Loading and Unloading,Purchase,LU/0708,,"8,000.00"
+,Labour at godown,,,,
+9-Jul-26,By Freight Inward,Purchase,TR/0709,,"8,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Jul-26,To SBI Current A/c,Payment,BP/0710,"46,974.00",
+,Weekly payment,,,,
+13-Jul-26,By Freight Inward,Purchase,TR/0713,,"3,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Jul-26,By Freight Inward,Purchase,TR/0714,,"23,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Jul-26,By Freight Inward,Purchase,TR/0715,,"6,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Jul-26,By Freight Inward,Purchase,TR/0716,,"22,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Jul-26,By Loading and Unloading,Purchase,LU/0716,,"4,250.00"
+,Labour at godown,,,,
+17-Jul-26,By Freight Inward,Purchase,TR/0717,,"19,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Jul-26,By Loading and Unloading,Purchase,LU/0717,,"7,050.00"
+,Labour at godown,,,,
+17-Jul-26,To SBI Current A/c,Payment,BP/0717,"81,422.00",
+,Weekly payment,,,,
+20-Jul-26,By Freight Inward,Purchase,TR/0720,,"22,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Jul-26,By Freight Inward,Purchase,TR/0721,,"7,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-Jul-26,By Freight Inward,Purchase,TR/0722,,"18,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Jul-26,By Freight Inward,Purchase,TR/0723,,"6,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Jul-26,By Freight Inward,Purchase,TR/0724,,"15,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Jul-26,To SBI Current A/c,Payment,BP/0724,"70,467.00",
+,Weekly payment,,,,
+27-Jul-26,By Freight Inward,Purchase,TR/0727,,"17,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Jul-26,By Freight Inward,Purchase,TR/0728,,"23,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Jul-26,To TDS on Freight 194C,Journal,JV/07,"5,490.00",
+,TDS for the month,,,,
+29-Jul-26,By Freight Inward,Purchase,TR/0729,,"16,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+30-Jul-26,By Freight Inward,Purchase,TR/0730,,"25,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+30-Jul-26,By Loading and Unloading,Purchase,LU/0730,,"4,700.00"
+,Labour at godown,,,,
+31-Jul-26,By Freight Inward,Purchase,TR/0731,,"8,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+31-Jul-26,By Loading and Unloading,Purchase,LU/0731,,"5,050.00"
+,Labour at godown,,,,
+31-Jul-26,To SBI Current A/c,Payment,BP/0731,"92,421.00",
+,Weekly payment,,,,
+3-Aug-26,By Freight Inward,Purchase,TR/0803,,"11,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Aug-26,By Loading and Unloading,Purchase,LU/0803,,"7,350.00"
+,Labour at godown,,,,
+4-Aug-26,By Freight Inward,Purchase,TR/0804,,"4,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-Aug-26,By Freight Inward,Purchase,TR/0805,,"14,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+6-Aug-26,By Freight Inward,Purchase,TR/0806,,"16,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+7-Aug-26,To SBI Current A/c,Payment,BP/0807,"57,932.00",
+,Weekly payment,,,,
+10-Aug-26,By Freight Inward,Purchase,TR/0810,,"16,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Aug-26,By Loading and Unloading,Purchase,LU/0810,,"8,500.00"
+,Labour at godown,,,,
+11-Aug-26,By Freight Inward,Purchase,TR/0811,,"14,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Aug-26,By Freight Inward,Purchase,TR/0812,,"22,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Aug-26,By Freight Inward,Purchase,TR/0813,,"15,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Aug-26,By Freight Inward,Purchase,TR/0814,,"4,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Aug-26,By Loading and Unloading,Purchase,LU/0814,,"8,600.00"
+,Labour at godown,,,,
+14-Aug-26,To SBI Current A/c,Payment,BP/0814,"87,198.00",
+,Weekly payment,,,,
+17-Aug-26,By Freight Inward,Purchase,TR/0817,,"15,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Aug-26,By Freight Inward,Purchase,TR/0818,,"17,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Aug-26,By Loading and Unloading,Purchase,LU/0818,,"4,400.00"
+,Labour at godown,,,,
+19-Aug-26,By Freight Inward,Purchase,TR/0819,,"22,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Aug-26,By Loading and Unloading,Purchase,LU/0819,,"7,750.00"
+,Labour at godown,,,,
+20-Aug-26,By Freight Inward,Purchase,TR/0820,,"22,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Aug-26,By Freight Inward,Purchase,TR/0821,,"11,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Aug-26,To SBI Current A/c,Payment,BP/0821,"99,890.00",
+,Weekly payment,,,,
+24-Aug-26,By Freight Inward,Purchase,TR/0824,,"16,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Aug-26,By Loading and Unloading,Purchase,LU/0824,,"5,500.00"
+,Labour at godown,,,,
+25-Aug-26,By Freight Inward,Purchase,TR/0825,,"16,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Aug-26,By Freight Inward,Purchase,TR/0826,,"9,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Aug-26,To SBI Current A/c,Payment,BP/0828,"52,784.00",
+,Weekly payment,,,,
+28-Aug-26,To TDS on Freight 194C,Journal,JV/08,"5,868.00",
+,TDS for the month,,,,
+31-Aug-26,By Freight Inward,Purchase,TR/0831,,"17,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Sep-26,By Freight Inward,Purchase,TR/0901,,"14,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Sep-26,By Loading and Unloading,Purchase,LU/0901,,"3,550.00"
+,Labour at godown,,,,
+2-Sep-26,By Freight Inward,Purchase,TR/0902,,"11,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Sep-26,By Loading and Unloading,Purchase,LU/0902,,"5,050.00"
+,Labour at godown,,,,
+3-Sep-26,By Freight Inward,Purchase,TR/0903,,"8,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Sep-26,By Freight Inward,Purchase,TR/0904,,"25,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Sep-26,To SBI Current A/c,Payment,BP/0904,"77,172.00",
+,Weekly payment,,,,
+8-Sep-26,By Freight Inward,Purchase,TR/0908,,"12,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Sep-26,By Loading and Unloading,Purchase,LU/0908,,"3,750.00"
+,Labour at godown,,,,
+10-Sep-26,By Freight Inward,Purchase,TR/0910,,"5,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Sep-26,By Freight Inward,Purchase,TR/0911,,"20,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Sep-26,To SBI Current A/c,Payment,BP/0911,"45,112.00",
+,Weekly payment,,,,
+14-Sep-26,By Freight Inward,Purchase,TR/0914,,"14,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Sep-26,By Freight Inward,Purchase,TR/0915,,"13,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Sep-26,By Loading and Unloading,Purchase,LU/0915,,"6,050.00"
+,Labour at godown,,,,
+16-Sep-26,By Freight Inward,Purchase,TR/0916,,"12,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Sep-26,By Loading and Unloading,Purchase,LU/0916,,"7,850.00"
+,Labour at godown,,,,
+17-Sep-26,By Freight Inward,Purchase,TR/0917,,"3,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Sep-26,By Freight Inward,Purchase,TR/0918,,"10,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Sep-26,To SBI Current A/c,Payment,BP/0918,"65,712.00",
+,Weekly payment,,,,
+21-Sep-26,By Freight Inward,Purchase,TR/0921,,"23,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Sep-26,By Loading and Unloading,Purchase,LU/0921,,"3,300.00"
+,Labour at godown,,,,
+22-Sep-26,By Freight Inward,Purchase,TR/0922,,"9,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-Sep-26,By Loading and Unloading,Purchase,LU/0922,,"4,300.00"
+,Labour at godown,,,,
+23-Sep-26,By Freight Inward,Purchase,TR/0923,,"6,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Sep-26,By Freight Inward,Purchase,TR/0924,,"20,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Sep-26,By Freight Inward,Purchase,TR/0925,,"6,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Sep-26,To SBI Current A/c,Payment,BP/0925,"73,261.00",
+,Weekly payment,,,,
+28-Sep-26,By Freight Inward,Purchase,TR/0928,,"15,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Sep-26,To TDS on Freight 194C,Journal,JV/09,"5,355.00",
+,TDS for the month,,,,
+29-Sep-26,By Freight Inward,Purchase,TR/0929,,"4,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+30-Sep-26,By Freight Inward,Purchase,TR/0930,,"25,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+30-Sep-26,By Loading and Unloading,Purchase,LU/0930,,"2,200.00"
+,Labour at godown,,,,
+1-Oct-26,By Freight Inward,Purchase,TR/1001,,"23,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Oct-26,By Loading and Unloading,Purchase,LU/1001,,"4,800.00"
+,Labour at godown,,,,
+2-Oct-26,By Freight Inward,Purchase,TR/1002,,"25,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Oct-26,By Loading and Unloading,Purchase,LU/1002,,"2,100.00"
+,Labour at godown,,,,
+2-Oct-26,To SBI Current A/c,Payment,BP/1002,"95,792.00",
+,Weekly payment,,,,
+5-Oct-26,By Freight Inward,Purchase,TR/1005,,"17,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+7-Oct-26,By Freight Inward,Purchase,TR/1007,,"4,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Oct-26,By Freight Inward,Purchase,TR/1008,,"5,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+9-Oct-26,By Freight Inward,Purchase,TR/1009,,"7,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+9-Oct-26,By Loading and Unloading,Purchase,LU/1009,,"5,950.00"
+,Labour at godown,,,,
+9-Oct-26,To SBI Current A/c,Payment,BP/1009,"46,119.00",
+,Weekly payment,,,,
+12-Oct-26,By Freight Inward,Purchase,TR/1012,,"16,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Oct-26,By Freight Inward,Purchase,TR/1013,,"15,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Oct-26,By Freight Inward,Purchase,TR/1014,,"23,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Oct-26,By Loading and Unloading,Purchase,LU/1014,,"5,200.00"
+,Labour at godown,,,,
+15-Oct-26,By Freight Inward,Purchase,TR/1015,,"3,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Oct-26,By Freight Inward,Purchase,TR/1016,,"7,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Oct-26,To SBI Current A/c,Payment,BP/1016,"69,772.00",
+,Weekly payment,,,,
+19-Oct-26,By Freight Inward,Purchase,TR/1019,,"14,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Oct-26,By Loading and Unloading,Purchase,LU/1019,,"7,500.00"
+,Labour at godown,,,,
+20-Oct-26,By Freight Inward,Purchase,TR/1020,,"16,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Oct-26,By Freight Inward,Purchase,TR/1021,,"15,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+21-Oct-26,By Loading and Unloading,Purchase,LU/1021,,"4,750.00"
+,Labour at godown,,,,
+23-Oct-26,By Freight Inward,Purchase,TR/1023,,"24,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Oct-26,To SBI Current A/c,Payment,BP/1023,"82,442.00",
+,Weekly payment,,,,
+26-Oct-26,By Freight Inward,Purchase,TR/1026,,"6,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+27-Oct-26,By Freight Inward,Purchase,TR/1027,,"4,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Oct-26,By Freight Inward,Purchase,TR/1028,,"19,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Oct-26,To TDS on Freight 194C,Journal,JV/10,"5,644.00",
+,TDS for the month,,,,
+29-Oct-26,By Freight Inward,Purchase,TR/1029,,"7,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+29-Oct-26,By Loading and Unloading,Purchase,LU/1029,,"6,850.00"
+,Labour at godown,,,,
+30-Oct-26,To SBI Current A/c,Payment,BP/1030,"42,674.00",
+,Weekly payment,,,,
+2-Nov-26,By Freight Inward,Purchase,TR/1102,,"10,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Nov-26,By Freight Inward,Purchase,TR/1103,,"4,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Nov-26,By Freight Inward,Purchase,TR/1104,,"14,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Nov-26,By Loading and Unloading,Purchase,LU/1104,,"6,650.00"
+,Labour at godown,,,,
+6-Nov-26,To SBI Current A/c,Payment,BP/1106,"36,128.00",
+,Weekly payment,,,,
+9-Nov-26,By Freight Inward,Purchase,TR/1109,,"9,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+9-Nov-26,By Loading and Unloading,Purchase,LU/1109,,"5,950.00"
+,Labour at godown,,,,
+10-Nov-26,By Freight Inward,Purchase,TR/1110,,"7,650.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Nov-26,By Loading and Unloading,Purchase,LU/1110,,"6,850.00"
+,Labour at godown,,,,
+11-Nov-26,By Freight Inward,Purchase,TR/1111,,"10,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Nov-26,By Freight Inward,Purchase,TR/1112,,"15,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Nov-26,By Freight Inward,Purchase,TR/1113,,"23,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Nov-26,By Loading and Unloading,Purchase,LU/1113,,"7,100.00"
+,Labour at godown,,,,
+13-Nov-26,To SBI Current A/c,Payment,BP/1113,"81,643.00",
+,Weekly payment,,,,
+16-Nov-26,By Freight Inward,Purchase,TR/1116,,"13,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+16-Nov-26,By Loading and Unloading,Purchase,LU/1116,,"5,850.00"
+,Labour at godown,,,,
+17-Nov-26,By Freight Inward,Purchase,TR/1117,,"5,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Nov-26,By Freight Inward,Purchase,TR/1118,,"22,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Nov-26,By Loading and Unloading,Purchase,LU/1118,,"6,950.00"
+,Labour at godown,,,,
+19-Nov-26,By Freight Inward,Purchase,TR/1119,,"21,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+20-Nov-26,By Freight Inward,Purchase,TR/1120,,"21,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+20-Nov-26,To SBI Current A/c,Payment,BP/1120,"94,654.00",
+,Weekly payment,,,,
+23-Nov-26,By Freight Inward,Purchase,TR/1123,,"24,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Nov-26,By Freight Inward,Purchase,TR/1125,,"21,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Nov-26,By Freight Inward,Purchase,TR/1126,,"16,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+27-Nov-26,By Freight Inward,Purchase,TR/1127,,"23,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+27-Nov-26,To SBI Current A/c,Payment,BP/1127,"86,910.00",
+,Weekly payment,,,,
+28-Nov-26,To TDS on Freight 194C,Journal,JV/11,"6,085.00",
+,TDS for the month,,,,
+30-Nov-26,By Freight Inward,Purchase,TR/1130,,"17,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Dec-26,By Freight Inward,Purchase,TR/1201,,"20,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Dec-26,By Freight Inward,Purchase,TR/1202,,"4,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+2-Dec-26,By Loading and Unloading,Purchase,LU/1202,,"6,600.00"
+,Labour at godown,,,,
+4-Dec-26,By Freight Inward,Purchase,TR/1204,,"14,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Dec-26,To SBI Current A/c,Payment,BP/1204,"60,680.00",
+,Weekly payment,,,,
+7-Dec-26,By Freight Inward,Purchase,TR/1207,,"19,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Dec-26,By Freight Inward,Purchase,TR/1208,,"9,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Dec-26,By Loading and Unloading,Purchase,LU/1208,,"2,850.00"
+,Labour at godown,,,,
+9-Dec-26,By Freight Inward,Purchase,TR/1209,,"15,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Dec-26,By Freight Inward,Purchase,TR/1210,,"16,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Dec-26,By Loading and Unloading,Purchase,LU/1210,,"8,050.00"
+,Labour at godown,,,,
+11-Dec-26,By Freight Inward,Purchase,TR/1211,,"4,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Dec-26,To SBI Current A/c,Payment,BP/1211,"75,233.00",
+,Weekly payment,,,,
+14-Dec-26,By Freight Inward,Purchase,TR/1214,,"22,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Dec-26,By Loading and Unloading,Purchase,LU/1214,,"7,850.00"
+,Labour at godown,,,,
+15-Dec-26,By Freight Inward,Purchase,TR/1215,,"12,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Dec-26,By Loading and Unloading,Purchase,LU/1215,,"5,650.00"
+,Labour at godown,,,,
+16-Dec-26,By Freight Inward,Purchase,TR/1216,,"18,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Dec-26,By Freight Inward,Purchase,TR/1217,,"18,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Dec-26,By Loading and Unloading,Purchase,LU/1217,,"5,250.00"
+,Labour at godown,,,,
+18-Dec-26,By Freight Inward,Purchase,TR/1218,,"20,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Dec-26,By Loading and Unloading,Purchase,LU/1218,,"3,700.00"
+,Labour at godown,,,,
+18-Dec-26,To SBI Current A/c,Payment,BP/1218,"1,11,338.00",
+,Weekly payment,,,,
+21-Dec-26,By Freight Inward,Purchase,TR/1221,,"4,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Dec-26,By Freight Inward,Purchase,TR/1223,,"8,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Dec-26,By Freight Inward,Purchase,TR/1224,,"16,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Dec-26,By Loading and Unloading,Purchase,LU/1224,,"7,950.00"
+,Labour at godown,,,,
+25-Dec-26,By Freight Inward,Purchase,TR/1225,,"6,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Dec-26,To SBI Current A/c,Payment,BP/1225,"50,059.00",
+,Weekly payment,,,,
+28-Dec-26,By Freight Inward,Purchase,TR/1228,,"10,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Dec-26,To TDS on Freight 194C,Journal,JV/12,"5,846.00",
+,TDS for the month,,,,
+30-Dec-26,By Freight Inward,Purchase,TR/1230,,"14,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+30-Dec-26,By Loading and Unloading,Purchase,LU/1230,,"8,450.00"
+,Labour at godown,,,,
+1-Jan-27,By Freight Inward,Purchase,TR/0101,,"9,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Jan-27,To SBI Current A/c,Payment,BP/0101,"39,299.00",
+,Weekly payment,,,,
+6-Jan-27,By Freight Inward,Purchase,TR/0106,,"5,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+6-Jan-27,By Loading and Unloading,Purchase,LU/0106,,"8,700.00"
+,Labour at godown,,,,
+7-Jan-27,By Freight Inward,Purchase,TR/0107,,"12,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+7-Jan-27,By Loading and Unloading,Purchase,LU/0107,,"8,500.00"
+,Labour at godown,,,,
+8-Jan-27,By Freight Inward,Purchase,TR/0108,,"5,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+8-Jan-27,To SBI Current A/c,Payment,BP/0108,"40,425.00",
+,Weekly payment,,,,
+11-Jan-27,By Freight Inward,Purchase,TR/0111,,"25,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Jan-27,By Freight Inward,Purchase,TR/0112,,"7,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Jan-27,By Loading and Unloading,Purchase,LU/0112,,"8,250.00"
+,Labour at godown,,,,
+13-Jan-27,By Freight Inward,Purchase,TR/0113,,"13,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+13-Jan-27,By Loading and Unloading,Purchase,LU/0113,,"3,800.00"
+,Labour at godown,,,,
+14-Jan-27,By Freight Inward,Purchase,TR/0114,,"12,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+14-Jan-27,By Loading and Unloading,Purchase,LU/0114,,"6,200.00"
+,Labour at godown,,,,
+15-Jan-27,By Freight Inward,Purchase,TR/0115,,"22,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Jan-27,By Loading and Unloading,Purchase,LU/0115,,"7,050.00"
+,Labour at godown,,,,
+15-Jan-27,To SBI Current A/c,Payment,BP/0115,"99,848.00",
+,Weekly payment,,,,
+18-Jan-27,By Freight Inward,Purchase,TR/0118,,"8,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+20-Jan-27,By Freight Inward,Purchase,TR/0120,,"12,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+20-Jan-27,By Loading and Unloading,Purchase,LU/0120,,"6,950.00"
+,Labour at godown,,,,
+22-Jan-27,By Freight Inward,Purchase,TR/0122,,"12,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-Jan-27,To SBI Current A/c,Payment,BP/0122,"45,670.00",
+,Weekly payment,,,,
+25-Jan-27,By Freight Inward,Purchase,TR/0125,,"24,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Jan-27,By Loading and Unloading,Purchase,LU/0125,,"3,300.00"
+,Labour at godown,,,,
+26-Jan-27,By Freight Inward,Purchase,TR/0126,,"19,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Jan-27,By Loading and Unloading,Purchase,LU/0126,,"3,900.00"
+,Labour at godown,,,,
+27-Jan-27,By Freight Inward,Purchase,TR/0127,,"9,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Jan-27,By Freight Inward,Purchase,TR/0128,,"22,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+28-Jan-27,To TDS on Freight 194C,Journal,JV/01,"5,620.00",
+,TDS for the month,,,,
+29-Jan-27,To SBI Current A/c,Payment,BP/0129,"75,559.00",
+,Weekly payment,,,,
+2-Feb-27,By Freight Inward,Purchase,TR/0202,,"19,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Feb-27,By Freight Inward,Purchase,TR/0204,,"8,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-Feb-27,By Freight Inward,Purchase,TR/0205,,"21,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-Feb-27,To SBI Current A/c,Payment,BP/0205,"51,700.00",
+,Weekly payment,,,,
+8-Feb-27,By Freight Inward,Purchase,TR/0208,,"6,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+9-Feb-27,By Freight Inward,Purchase,TR/0209,,"4,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+10-Feb-27,By Freight Inward,Purchase,TR/0210,,"7,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Feb-27,By Freight Inward,Purchase,TR/0211,,"10,600.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Feb-27,By Loading and Unloading,Purchase,LU/0211,,"5,300.00"
+,Labour at godown,,,,
+12-Feb-27,By Freight Inward,Purchase,TR/0212,,"9,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Feb-27,By Loading and Unloading,Purchase,LU/0212,,"7,000.00"
+,Labour at godown,,,,
+12-Feb-27,To SBI Current A/c,Payment,BP/0212,"50,260.00",
+,Weekly payment,,,,
+15-Feb-27,By Freight Inward,Purchase,TR/0215,,"19,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Feb-27,By Loading and Unloading,Purchase,LU/0215,,"4,650.00"
+,Labour at godown,,,,
+16-Feb-27,By Freight Inward,Purchase,TR/0216,,"23,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Feb-27,By Freight Inward,Purchase,TR/0217,,"11,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Feb-27,By Freight Inward,Purchase,TR/0218,,"6,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Feb-27,By Freight Inward,Purchase,TR/0219,,"7,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Feb-27,By Loading and Unloading,Purchase,LU/0219,,"3,150.00"
+,Labour at godown,,,,
+19-Feb-27,To SBI Current A/c,Payment,BP/0219,"73,876.00",
+,Weekly payment,,,,
+22-Feb-27,By Freight Inward,Purchase,TR/0222,,"12,400.00"
+,Lorry hire Ludhiana to Delhi,,,,
+22-Feb-27,By Loading and Unloading,Purchase,LU/0222,,"4,550.00"
+,Labour at godown,,,,
+24-Feb-27,By Freight Inward,Purchase,TR/0224,,"13,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Feb-27,By Freight Inward,Purchase,TR/0225,,"8,350.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Feb-27,By Freight Inward,Purchase,TR/0226,,"4,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Feb-27,To SBI Current A/c,Payment,BP/0226,"46,448.00",
+,Weekly payment,,,,
+28-Feb-27,To TDS on Freight 194C,Journal,JV/02,"4,381.00",
+,TDS for the month,,,,
+1-Mar-27,By Freight Inward,Purchase,TR/0301,,"12,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+1-Mar-27,By Loading and Unloading,Purchase,LU/0301,,"8,400.00"
+,Labour at godown,,,,
+2-Mar-27,By Freight Inward,Purchase,TR/0302,,"23,200.00"
+,Lorry hire Ludhiana to Delhi,,,,
+3-Mar-27,By Freight Inward,Purchase,TR/0303,,"9,900.00"
+,Lorry hire Ludhiana to Delhi,,,,
+4-Mar-27,By Freight Inward,Purchase,TR/0304,,"19,500.00"
+,Lorry hire Ludhiana to Delhi,,,,
+5-Mar-27,To SBI Current A/c,Payment,BP/0305,"66,582.00",
+,Weekly payment,,,,
+8-Mar-27,By Freight Inward,Purchase,TR/0308,,"25,300.00"
+,Lorry hire Ludhiana to Delhi,,,,
+9-Mar-27,By Freight Inward,Purchase,TR/0309,,"13,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+11-Mar-27,By Freight Inward,Purchase,TR/0311,,"18,000.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Mar-27,By Freight Inward,Purchase,TR/0312,,"24,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+12-Mar-27,To SBI Current A/c,Payment,BP/0312,"79,783.00",
+,Weekly payment,,,,
+15-Mar-27,By Freight Inward,Purchase,TR/0315,,"14,450.00"
+,Lorry hire Ludhiana to Delhi,,,,
+15-Mar-27,By Loading and Unloading,Purchase,LU/0315,,"3,350.00"
+,Labour at godown,,,,
+16-Mar-27,By Freight Inward,Purchase,TR/0316,,"6,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+17-Mar-27,By Freight Inward,Purchase,TR/0317,,"24,100.00"
+,Lorry hire Ludhiana to Delhi,,,,
+18-Mar-27,By Freight Inward,Purchase,TR/0318,,"22,550.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Mar-27,By Freight Inward,Purchase,TR/0319,,"22,850.00"
+,Lorry hire Ludhiana to Delhi,,,,
+19-Mar-27,By Loading and Unloading,Purchase,LU/0319,,"3,600.00"
+,Labour at godown,,,,
+19-Mar-27,To SBI Current A/c,Payment,BP/0319,"95,954.00",
+,Weekly payment,,,,
+22-Mar-27,By Freight Inward,Purchase,TR/0322,,"3,950.00"
+,Lorry hire Ludhiana to Delhi,,,,
+23-Mar-27,By Freight Inward,Purchase,TR/0323,,"6,250.00"
+,Lorry hire Ludhiana to Delhi,,,,
+24-Mar-27,By Freight Inward,Purchase,TR/0324,,"14,150.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Mar-27,By Freight Inward,Purchase,TR/0325,,"4,800.00"
+,Lorry hire Ludhiana to Delhi,,,,
+25-Mar-27,By Loading and Unloading,Purchase,LU/0325,,"4,450.00"
+,Labour at godown,,,,
+26-Mar-27,By Freight Inward,Purchase,TR/0326,,"8,700.00"
+,Lorry hire Ludhiana to Delhi,,,,
+26-Mar-27,To SBI Current A/c,Payment,BP/0326,"47,665.00",
+,Weekly payment,,,,
+28-Mar-27,To TDS on Freight 194C,Journal,JV/03,"5,890.00",
+,TDS for the month,,,,
+29-Mar-27,By Freight Inward,Purchase,TR/0329,,"16,750.00"
+,Lorry hire Ludhiana to Delhi,,,,
+29-Mar-27,By Loading and Unloading,Purchase,LU/0329,,"7,850.00"
+,Labour at godown,,,,
+30-Mar-27,By Freight Inward,Purchase,TR/0330,,"11,050.00"
+,Lorry hire Ludhiana to Delhi,,,,
+,Current Total,,,"35,87,694.00","36,37,750.00"
+,Closing Balance,,,"50,056.00",
